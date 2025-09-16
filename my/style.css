@@ -1,0 +1,167 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+background-color: #092d80;
+  color: #fff;
+}
+
+
+.container {
+  background:blue;
+  padding: 40px 30px;
+  border-radius: 12px;
+  width: 420px;
+  text-align: center;
+  
+  
+  display: none;
+}
+.container.active
+ {
+     display: block; 
+    
+    }
+
+.container h1, .container h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  color: #f5f5f5;
+  letter-spacing: 1px;
+}
+
+
+.container input,
+.container textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+
+
+.container button {
+  padding: 12px 18px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #7aa2ff;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+.container p {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ccc;
+}
+.container a {
+  color: #7aa2ff;
+  font-weight: 500;
+  cursor: pointer;
+}
+.container a:hover {
+  color: #9bb8ff;
+  text-decoration: underline;
+}
+
+
+#togglePassword,
+#togglePasswordLogin {
+  position: relative;
+  left: 180px;
+  bottom: 65px;
+  color: #222;
+  cursor: pointer;
+}
+
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.product-card {
+  width: 180px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+  text-align: center;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.product-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+.product-card h3 {
+  margin: 8px 0 4px;
+  font-size: 16px;
+  color: #222;
+}
+.product-card p {
+  font-size: 13px;
+  color: #555;
+  padding: 0 8px;
+}
+.product-card .price {
+  font-weight: bold;
+  color: #2575fc;
+  margin: 6px 0;
+}
+.product-card button {
+  margin: 10px 0 15px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #667eea, #6b46c1);
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.product-card button:hover {
+  background: linear-gradient(135deg, #6b46c1, #764ba2);
+}
+
+
+#stickyCart {
+  background: rgba(0, 0, 0, 0.85);
+  color: whitesmoke;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+}
+#stickyCart button {
+  margin: 6px 5px 0 0;
+  padding: 8px 12px;
+  font-size: 13px;
+  border-radius: 6px;
+}
+#stickyCart p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+

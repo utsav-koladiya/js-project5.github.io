@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel System</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+  
+  <div class="container active" id="signupBox">
+    <h1>Admin Signup</h1>
+    <input type="text" placeholder="Enter Username" id="signupUser">
+    <input type="password" placeholder="Enter Password" id="signupPass">
+    <i class="fa-solid fa-eye" id="togglePassword"></i>
+    <button onclick="signup()">Signup</button>
+    <p>Already have an account? <a onclick="switchBox('loginBox')">Login</a></p>
+  </div>
+
+  
+  <div class="container" id="loginBox">
+    <h1>Admin Login</h1>
+    <input type="text" placeholder="Enter Username" id="loginUser">
+    <input type="password" placeholder="Enter Password" id="loginPass">
+    <i class="fa-solid fa-eye" id="togglePasswordLogin"></i>
+    <button onclick="login()">Login</button>
+    <p>New here? <a onclick="switchBox('signupBox')">Signup</a></p>
+  </div>
+
+  
+  <div class="container" id="mainBox">
+    <h1>Welcome Admin</h1>
+    <button onclick="showAddProduct()">➕ Add Product</button>
+    <button onclick="showProducts()">📦 Show Products</button>
+  </div>
+
+  
+  <div class="container" id="formBox">
+    <h2>Add Product</h2>
+    <input type="text" id="productName" placeholder="Enter product name">
+    <input type="text" id="productPrice" placeholder="Enter product price">
+    <input type="text" id="productImage" placeholder="Enter image URL">
+    <textarea id="productDesc" rows="4" placeholder="Enter product description"></textarea>
+    <button onclick="saveProduct()">Save Product</button>
+    <button onclick="switchBox('mainBox')">⬅ Back</button>
+  </div>
+
+  
+  <div class="container" id="showBox">
+    <h2>Product List</h2>
+    <div class="product-list" id="productList"></div>
+    <button onclick="switchBox('mainBox')">⬅ Back</button>
+    <div class="cart" id="stickyCart">
+      🛒 Cart
+      <p id="selectedProduct">Selected: None</p>
+      <p id="unitPrice">Unit Price: ₹0</p>
+      <p id="quantityDisplay">Quantity: 0</p>
+      <button onclick="increase()">+</button>
+      <button onclick="decrease()">-</button>
+      <button onclick="resetCart()">Reset</button>
+      <p id="totalPrice">Total Price: ₹0</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
